@@ -18,13 +18,13 @@ Deberá de quedar tu configuración como sigue:
 
 Una vez hecho esto vamos a construir el proyecto para que se descarguen
 
-``bash
+```bash
 sencha app build
-``
+```
 
 Después de esto puedes irte a la carpeta build y de allí buscar **production** y la carpeta **ApCeneval**, copia y pega esa carpeta en static de tu proyecto de spring-boot y verifica que tengas la pantalla de bienvenida.
 
 Después puedes empezar a moitorear tu proyecto con
-``bash
+```bash
 sencha app watch
-``
+```
