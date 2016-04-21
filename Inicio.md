@@ -28,3 +28,12 @@ Después puedes empezar a moitorear tu proyecto con
 ```bash
 sencha app watch
 ```
+
+##Arquitectura básica
+La aplicación que se genero contiene tres carpetas donde trabajaremos el proyecto
+* app
+En esta carpeta se trabajan los modelos, entre ellos las definiciones de clases y stores, asi como los Controllers
+* build
+Cada que generemos una aplicación aquis e generan los archivos listos a poner en producción
+* classic
+Aquí se encuentran básicamente las vistas, en ella se enlazan por medio de sus respectivos **requires** las dependencias a los modelos de la carpeta **app**.
