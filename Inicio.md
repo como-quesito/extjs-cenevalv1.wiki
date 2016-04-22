@@ -24,16 +24,15 @@ sencha app build
 
 Después de esto puedes irte a la carpeta build y de allí buscar **production** y la carpeta **ApCeneval**, copia y pega esa carpeta en static de tu proyecto de spring-boot y verifica que tengas la pantalla de bienvenida.
 
-Después puedes empezar a moitorear tu proyecto con
+Después puedes empezar a **watchear** tu proyecto con
 ```bash
 sencha app watch
 ```
 
 ##Arquitectura básica
 La aplicación que se genero contiene tres carpetas donde trabajaremos el proyecto
-* app
-En esta carpeta se trabajan los modelos, entre ellos las definiciones de clases y stores, asi como los Controllers
-* build
-Cada que generemos una aplicación aquis e generan los archivos listos a poner en producción
-* classic
-Aquí se encuentran básicamente las vistas, en ella se enlazan por medio de sus respectivos **requires** las dependencias a los modelos de la carpeta **app**.
+* app: En esta carpeta se trabajan los modelos, entre ellos las definiciones de clases y stores, asi como los Controllers
+* build: Cada que generemos una aplicación aquis e generan los archivos listos a poner en producción
+* classic: Aquí se encuentran básicamente las vistas, en ella se enlazan por medio de sus respectivos **requires** las dependencias a los modelos de la carpeta **app**.
+
+Adaptando el esquema de las entidades del proyectos de **spring** vamos a 
