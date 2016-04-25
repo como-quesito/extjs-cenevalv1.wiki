@@ -16,7 +16,20 @@ Deberá de quedar tu configuración como sigue:
       "locale": "es",
 
 ```
-
+También es importante que en la etiqueta **"classic** de tu archivo **ap.json** tambien agregues el requerimiento de que se usara el locale, tal como se muestra en el siguiente fragmento de código.
+```javascript
+  "classic": {
+        "js": [
+            // Remove this entry to individually load sources from the framework.
+            {
+                "path": "${framework.dir}/build/ext-all-rtl-debug.js"
+            }
+        ],
+        "requires": [
+       "ext-locale"
+   ]
+    },
+```
 Una vez hecho esto vamos a construir el proyecto para que se descarguen
 
 ```bash
