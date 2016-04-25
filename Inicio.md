@@ -35,4 +35,9 @@ La aplicación que se genero contiene tres carpetas donde trabajaremos el proyec
 * build: Cada que generemos una aplicación aquis e generan los archivos listos a poner en producción
 * classic: Aquí se encuentran básicamente las vistas, en ella se enlazan por medio de sus respectivos **requires** las dependencias a los modelos de la carpeta **app**.
 
-Adaptando el esquema de las entidades del proyectos de **spring** vamos a 
+Adaptando el esquema de las entidades del proyectos de **spring** vamos a generar la entidad para los profesores:
+Para ellos nos vamos a la carpeta raíz de nuestra aplicación, en este caso la carpeta **ApCeneval** y en ella vamos a poner la siguiente linea en la terminal
+
+```bash
+sencha generate model Profesor id,login,password,nombre,paterno
+```
