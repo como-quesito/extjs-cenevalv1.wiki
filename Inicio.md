@@ -42,3 +42,19 @@ Para ellos nos vamos a la carpeta raíz de nuestra aplicación, en este caso la 
 ```bash
 sencha generate model Profesor id,login,password,nombre,paterno
 ```
+
+En la carpeta **app/model** quedera un nuevo archivo **Profesor.js** como el siguiente
+```javascript
+Ext.define('ApCeneval.model.Profesor', {
+    extend: 'Ext.data.Model',
+    
+    fields: [
+        { name: 'id', type: 'auto' },
+        { name: 'login', type: 'auto' },
+        { name: 'password', type: 'auto' },
+        { name: 'nombre', type: 'auto' },
+        { name: 'paterno', type: 'auto' }
+
+    ]
+});
+```
