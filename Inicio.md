@@ -76,4 +76,4 @@ Igualmente para generar una vista deberás emitir el siguiente comando
 ```bash
 sencha generate view FormularioX
 ```
-Se va a generar la vista para poder usarlo en  tu contenedor principal **Main.js**  deberas aseignarle un **xtype** para invocarlo en un arreglo de **item**
+Se va a generar la vista para poder usarlo en  tu contenedor principal **Main.js**  deberas aseignarle un **xtype** para invocarlo en un arreglo de **items**
