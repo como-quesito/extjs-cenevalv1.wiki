@@ -71,3 +71,9 @@ Ext.define('ApCeneval.model.Profesor', {
     ]
 });
 ```
+
+Igualmente para generar una vista deberás emitir el siguiente comando
+```bash
+sencha generate view FormularioX
+```
+Se va a generar la vista para poder usarlo en  tu contenedor principal deberas aseignarle un **xtype** para invocarlo en un arreglo de **item**
