@@ -108,8 +108,30 @@ sencha generate model Reactivo tema,pregunta,retroalimentacion,urlimagen,opcione
 
 Vamos a modificar el archivo, ya que debemos poner la dependencia a opciones y agregar el tipo de dato que se va a manejar, en este caso **json** y tambien la arquitectura, en este caso **REST**. El archivo debe de quedar como sigue
 
+```javascript
+Ext.define('ApCeneval.model.Reactivo', {
+    extend: 'Ext.data.Model',
+    requires:[
+      'ApCeneval.model.Opcion'
+    ]
 
+    fields: [
+        { name: 'tema', type: 'auto' },
+        { name: 'pregunta', type: 'auto' },
+        { name: 'retroalimentacion', type: 'auto' },
+        { name: 'urlimagen', type: 'auto' },
+        { name: 'opciones', type: 'Opcion' },
 
+    ],
+    proxy:{
+      tye:'rest',
+      url:'http://localhost:9999/reactivo',
+      reader:{
+        type:'json'
+      }
+    }
+});
+```
 
 
 
