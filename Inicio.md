@@ -77,3 +77,39 @@ Igualmente para generar una vista deberás emitir el siguiente comando
 sencha generate view FormularioX
 ```
 Se va a generar la vista para poder usarlo en  tu contenedor principal **Main.js**  deberas aseignarle un **xtype** para invocarlo en un arreglo de **items**
+
+## Creación del modelo para **Opcion** y **Reactivo**
+Primero debemos generar el modelo de **Opcion**, ya que los reactivos contienen un arreglo de opciones, teniendose entonces como dependencia directa de **Reactivo**
+Dentro de la raiz del proyecto principal de nuestro proyecto **ApCeneval** generamos un modelo por medio de la línea
+
+```bash
+sencha generate model Opcion titulo,acierto
+```
+
+Vamos a tener un archivo **js** generado en el paquete model de nuestro proyecto, debemos agregar un **alias** al modelo para poder identificarlo dentro de nuestra arquitectura en **ExtJS**, en este momento todavía no es necesario adecuado agergar el tipo de dato ni el proxy, pues **Opcion** es una dependencia a **Reactivo**, el archivo queda así:
+```javascript
+Ext.define('ApCeneval.model.Opcion', {
+    extend: 'Ext.data.Model',
+    alias:'opcion',
+    
+    fields: [
+        { name: 'titulo', type: 'string' },
+        { name: 'acierto', type: 'boolean' }
+
+    ]
+});
+
+```
+
+Para la generacion de reactivo procedemos emitiendo la linea
+```bash
+sencha generate model Reactivo tema,pregunta,retroalimentacion,urlimagen,opciones
+```
+
+Vamos a modificar el archivo, ya que debemos poner la dependencia a opciones y agregar el tipo de dato que se va a manejar, en este caso **json** y tambien la arquitectura, en este caso **REST**. El archivo debe de quedar como sigue
+
+
+
+
+
+
