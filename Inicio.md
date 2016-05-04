@@ -76,7 +76,13 @@ Igualmente para generar una vista deberás emitir el siguiente comando
 ```bash
 sencha generate view FormularioX
 ```
-Se va a generar la vista para poder usarlo en  tu contenedor principal **Main.js**  deberas aseignarle un **xtype** para invocarlo en un arreglo de **items**
+
+Muchas veces es necesario tener por ejemplo una clase base distinta a la generada por defecto, la cual es un panel normal, por ejemplo, en algunos casos prácticos será indispensable tener un **tab.Panel**, para ello la vista se generarra como:
+
+```bash
+sencha generate view -base Ext.tab.Panel PanelsilloTabs
+```
+En ambos casos se va a generar la vista para poder usarlo en  tu contenedor principal **Main.js**  deberas aseignarle un **xtype** para invocarlo en un arreglo de **items**
 
 ## Creación del modelo para **Opcion** y **Reactivo**
 Primero debemos generar el modelo de **Opcion**, ya que los reactivos contienen un arreglo de opciones, teniendose entonces como dependencia directa de **Reactivo**
